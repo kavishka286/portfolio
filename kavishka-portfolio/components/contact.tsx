@@ -58,7 +58,7 @@ const contactInfo = [
   },
 ]
 
-const quickLinks = ["Home", "About", "Skills", "Projects", "Services", "Contact"]
+const quickLinks = ["Home", "About", "Skills", "Projects", "Services", "Certifications", "Contact"]
 
 export function Contact() {
   const { ref, inView } = useInView()
