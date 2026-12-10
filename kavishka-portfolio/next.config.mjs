@@ -1,14 +1,7 @@
+import { fileURLToPath } from "node:url";
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
-  typescript: {
-    ignoreBuildErrors: true,
-  },
-  images: {
-    unoptimized: true,
-  },
-}
-
-export default nextConfig
+  poweredByHeader: false,
+  turbopack: { root: fileURLToPath(new URL(".", import.meta.url)) },
+};
+export default nextConfig;
