@@ -13,6 +13,10 @@ The npm lockfile is authoritative. `vaul` was updated to a React 19-compatible r
 
 ## Content and privacy
 
+The project gallery data lives in `lib/projects.ts`. Its default All filter displays all 13 projects without collapsing older work. The 10 original gallery entries retain their exact source titles, descriptions, categories, badges, repository URLs and image assets; the existing RoadSafety research appears as IntelliX. LIS and Restaurant Management are separate additions. Restaurant Management and Online Food Ordering have distinct repositories. Original cover illustrations for the three featured projects are explicitly labeled as conceptual artwork rather than application screenshots.
+
+Preserve original project assets and metadata when updating the gallery. No live-demo URLs existed in the original project list; only add a demo URL after verifying it.
+
 - The Download CV link serves only `public/Kavishka_Senavirathna_Public_CV.pdf`. This two-page public copy permanently removes reference contacts. Never add the original private CV to this repository.
 - The LIS case study contains only a high-level workflow and approved technical information. No private repository URL, patient data or source code is published.
 - Contact uses `mailto:` to prepare an email in the visitor's mail application. It does not claim delivery or require credentials or a paid service.

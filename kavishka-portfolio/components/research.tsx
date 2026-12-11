@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionHeading, Tags } from "./section-heading";
 import { ArrowUpRight } from "lucide-react";
 export function ResearchSection() {
@@ -11,6 +12,19 @@ export function ResearchSection() {
         >
           IntelliX — Real-Time Intelligent Road Safety Monitoring System
         </SectionHeading>
+        <figure className="research-cover">
+          <Image
+            src="/images/intellix-project-cover.svg"
+            alt="IntelliX road safety project cover: an illustrated road, vehicle detection regions and a camera"
+            width={1200}
+            height={750}
+            unoptimized
+          />
+          <figcaption>
+            Original IntelliX project cover · Conceptual illustration, not an
+            application screenshot.
+          </figcaption>
+        </figure>
         <div className="research-layout">
           <aside className="research-result">
             <p className="eyebrow">Final-year research</p>
