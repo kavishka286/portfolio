@@ -1,6 +1,6 @@
 export type Project = {
  title: string; category: string; description: string; image: string; tags: string[];
- categories: string[]; githubUrl?: string; demoUrl?: string; details?: string; detailHref?: string; illustration?: boolean;
+ categories: string[]; githubUrl?: string; demoUrl?: string; details?: string; detailHref?: string; illustration?: boolean; stockPhoto?: boolean; imageAlt?: string;
 };
 export const projectCategories = ["All", "Web App", "Mobile App", "Backend", "Website", "Booking Platform", "Mobile Game", "Healthcare Software", "Enterprise Software", "AI/Research"] as const;
 export const projects: Project[] = [
@@ -8,7 +8,7 @@ export const projects: Project[] = [
     "title": "Professional Laboratory Information System (LIS)",
     "category": "Healthcare Software",
     "description": "Independently developed healthcare software for clinical and diagnostic laboratories in Sri Lanka, connecting patient registration, orders, specimens, analyzer integration, clinical approval and PDF reporting.",
-    "image": "/images/lis-project-cover.svg",
+    "image": "/images/lis-project-photo.webp",
     "tags": [
       "C#",
       "ASP.NET Core / .NET 9",
@@ -23,13 +23,14 @@ export const projects: Project[] = [
     ],
     "details": "Architecture, backend APIs, SQL Server persistence, transactions, concurrency management, role-based access and laboratory integration. Ongoing independent development since January 2026.",
     "detailHref": "#lis",
-    "illustration": true
+    "stockPhoto": true,
+    "imageAlt": "Laboratory professionals working beside a microscope and specimen tubes in a clean clinical laboratory; illustrative stock photograph."
   },
   {
     "title": "IntelliX – Real-Time Intelligent Road Safety Monitoring System",
     "category": "AI/Research",
     "description": "Collaborative final-year research into computer-vision accident detection, incident verification and emergency response prioritization.",
-    "image": "/images/intellix-project-cover.svg",
+    "image": "/images/intellix-project-photo.webp",
     "tags": [
       "Python",
       "YOLOv11",
@@ -43,13 +44,14 @@ export const projects: Project[] = [
     "githubUrl": "https://github.com/DinuthRashmika/Road_Safety_Monitoring-_System",
     "details": "My contributions include YOLOv11 accident detection, parallel fire/smoke verification, six-parameter triage and GPS-enabled SOS alerts. June 2025–June 2026.",
     "detailHref": "#research",
-    "illustration": true
+    "stockPhoto": true,
+    "imageAlt": "Aerial photograph of vehicles moving through a highway interchange and signal-controlled urban roads; illustrative stock photograph."
   },
   {
     "title": "Restaurant Management System",
     "category": "Enterprise Software",
     "description": "Restaurant operations, reservations and order management through a Spring Boot backend, RESTful APIs and role-based access.",
-    "image": "/images/restaurant-project-cover.svg",
+    "image": "/images/restaurant-project-photo.webp",
     "tags": [
       "Java",
       "Spring Boot",
@@ -64,7 +66,8 @@ export const projects: Project[] = [
     ],
     "githubUrl": "https://github.com/DinuthRashmika/Restaurant-System",
     "details": "Contributed backend services and secure REST APIs, with Docker containerization and Azure Container Apps delivery. Separate repository from the original Online Food Ordering / Fast-Food project.",
-    "illustration": true
+    "stockPhoto": true,
+    "imageAlt": "Restaurant server presenting a handheld point-of-sale device to guests at a table; illustrative stock photograph."
   },
   {
     "title": "Taxi App",

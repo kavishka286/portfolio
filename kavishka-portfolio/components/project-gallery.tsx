@@ -50,14 +50,16 @@ export function ProjectGallery() {
               <div className="project-image">
                 <Image
                   src={p.image}
-                  alt={`${p.title} — ${p.illustration ? "original illustrated project cover" : "original portfolio image"}`}
+                  alt={p.imageAlt ?? `${p.title} — ${p.illustration ? "original illustrated project cover" : "original portfolio image"}`}
                   fill
                   sizes="(max-width: 480px) 92vw, (max-width: 1050px) 46vw, 31vw"
                   unoptimized={p.illustration}
                 />
               </div>
               <figcaption>
-                {p.illustration
+                {p.stockPhoto
+                  ? "Illustrative stock photograph · Not an application screenshot"
+                  : p.illustration
                   ? "Original project cover · Conceptual illustration, not an application screenshot"
                   : "Original project image"}
               </figcaption>
@@ -72,7 +74,7 @@ export function ProjectGallery() {
                 {p.details && <p>{p.details}</p>}
                 <a href={p.image} target="_blank" rel="noopener noreferrer">
                   View{" "}
-                  {p.illustration ? "cover illustration" : "original image"}{" "}
+                  {p.stockPhoto ? "cover photograph" : p.illustration ? "cover illustration" : "original image"}{" "}
                   <ArrowUpRight size={14} />
                 </a>
                 {p.detailHref && (
