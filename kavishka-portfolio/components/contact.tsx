@@ -47,6 +47,9 @@ export function Contact() {
               <p className="location">
                 <MapPin size={17} /> Sri Lanka
               </p>
+              <p className="location">
+                <a href="tel:+94740936503">+94 74 093 6503</a>
+              </p>
               <div className="actions">
                 <a
                   className="button secondary"

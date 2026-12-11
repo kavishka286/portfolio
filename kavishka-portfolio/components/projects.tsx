@@ -30,7 +30,7 @@ const projects = [
       "Contributed to backend services and RESTful APIs with role-based authentication; containerized application delivery using Docker and Azure Container Apps.",
     tags: ["Java", "Spring Boot", "React", "MongoDB", "Docker"],
     href: "https://github.com/DinuthRashmika/Restaurant-System",
-    image: "food-ordering-real.png",
+    image: null,
   },
   {
     title: "EV Charging Station Booking Platform",
@@ -64,6 +64,17 @@ const projects = [
     tags: ["MongoDB", "Express.js", "React", "Node.js"],
     href: "https://github.com/kavishka286/Medicare",
     image: "medicare-system-real.png",
+  },
+  {
+    title: "Online Food Ordering",
+    type: "Collaborative web application",
+    description:
+      "A food ordering application with restaurant management, order tracking and payment workflows.",
+    contribution:
+      "Collaborative development using React, Spring Boot and MongoDB.",
+    tags: ["React", "Spring Boot", "MongoDB"],
+    href: "https://github.com/DinuthRashmika/Fast-Food",
+    image: "food-ordering-real.png",
   },
   {
     title: "Taxi App",
@@ -243,7 +254,7 @@ export function Projects() {
         </div>
         <details className="more-projects">
           <summary>
-            Explore six more projects{" "}
+            Explore seven more projects{" "}
             <span>Mobile, web and backend development</span>
           </summary>
           <div className="project-grid">
@@ -269,12 +280,21 @@ function ProjectCard({ project: p }: { project: (typeof projects)[number] }) {
           />
         </div>
       ) : (
-        <div className="research-visual" aria-label="Research workflow diagram">
-          <span>PERCEIVE</span>
-          <span>VERIFY</span>
-          <span>PRIORITIZE</span>
-          <span>ALERT</span>
-          <small>IntelliX · Computer vision research</small>
+        <div
+          className="research-visual"
+          aria-label={
+            p.detail ? "Research workflow diagram" : "Backend workflow diagram"
+          }
+        >
+          <span>{p.detail ? "PERCEIVE" : "REST APIs"}</span>
+          <span>{p.detail ? "VERIFY" : "AUTHORIZE"}</span>
+          <span>{p.detail ? "PRIORITIZE" : "PERSIST"}</span>
+          <span>{p.detail ? "ALERT" : "CONTAINERIZE"}</span>
+          <small>
+            {p.detail
+              ? "IntelliX · Computer vision research"
+              : "Restaurant operations · Backend overview"}
+          </small>
         </div>
       )}
       <div className="project-body">
